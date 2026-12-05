@@ -1,9 +1,0 @@
-{
-  "name": "NexusCenterMenu",
-  "version": "1.0.0",
-  "author": "CS2Nexus",
-  "description": "Global Center Menu layer: every plugin menu (all ServerCommands admin command menus, VIP menu, !vfx, gun menu, ...) opens as a screen-centered menu navigated with WASD (W/S move, D or E select, A back) and closed with Tab. Works by intercepting CounterStrikeSharp's MenuManager at runtime - the ServerCommands / NexusLink / NexusAdminTools plugins are NOT modified and every server command keeps its original name and behaviour. Number keys 1-7 still select items as a fallback. Note: the ESC key is handled by the client only and never reaches the server, so Tab (the scoreboard key) is the close key - the standard used by every CS2 WASD menu.",
-  "commands": [],
-  "configs": [],
-  "dependencies": ["0Harmony.dll"]
-}
