@@ -1,0 +1,14 @@
+{
+  "name": "NexusMenus",
+  "version": "2.0.0",
+  "author": "NEPENTII / CS2Nexus",
+  "description": "ALL CS2NEXUS in-game features in ONE plugin (NexusMenus + NexusStreamer merged, v3.46.0): !report walks any player through the report flow (player list → reason) and files the report into the web panel's Admin → Reports tab; !admin opens the admin menu with ONLY the sections the caller's own permissions allow (read from ServerCommandsAdmins.json; the OWNER tag unlocks everything); !addstreamer / !removestreamer / !streamers relay the owner's streamer-role management to the panel. Relays over the same private 127.0.0.1 listener + x-api-key as NexusLink.",
+  "commands": [
+    { "name": "report", "description": "Open the report menu and file a report against an online player.", "usage": "!report", "aliases": ["/report"] },
+    { "name": "admin", "description": "Open the permission-aware admin menu (kick, mute, gag, ban, map, slap, slay, respawn, move, votekick, ...).", "usage": "!admin", "aliases": ["/admin"] },
+    { "name": "addstreamer", "description": "Owner-only: grant the streamer role on THIS server (the [ꜱᴛʀᴇᴀᴍᴇʀ] tag applies network-wide).", "usage": "!addstreamer <player | #userid | steamid64>", "aliases": [] },
+    { "name": "removestreamer", "description": "Owner-only: remove the streamer role from THIS server (!removestreamer <steamid64> alone removes it everywhere).", "usage": "!removestreamer <player | #userid | steamid64>", "aliases": [] },
+    { "name": "streamers", "description": "Owner-only: list the network streamers.", "usage": "!streamers", "aliases": [] }
+  ],
+  "configs": []
+}
